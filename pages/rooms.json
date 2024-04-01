@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Luxury Suite",
+        "rating": 4.5,
+        "latitude": 37.7865,
+        "longitude": -122.4057
+    },
+    {
+        "id": 2,
+        "title": "Cozy Loft",
+        "rating": 4.2,
+        "latitude": 37.7957,
+        "longitude": -122.4023
+    },
+    {
+        "id": 3,
+        "title": "Seaside Villa",
+        "rating": 4.8,
+        "latitude": 37.7986,
+        "longitude": -122.4072
+    },
+    {
+        "id": 4,
+        "title": "Spacious Loft",
+        "rating": 4.7,
+        "latitude": 37.7887,
+        "longitude": -122.4112
+    },
+    {
+        "id": 5,
+        "title": "Modern Apartment",
+        "rating": 4.6,
+        "latitude": 37.7912,
+        "longitude": -122.3995
+    },
+    {
+        "id": 6,
+        "title": "Charming Studio",
+        "rating": 4.4,
+        "latitude": 37.7980,
+        "longitude": -122.4103
+    }
+]
